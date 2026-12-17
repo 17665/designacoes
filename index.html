@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Versão: v2026.10.49 — VMC: semana que atravessa o mês/ano agora aparece certa (ex.: 28 de dezembro de 2026 - 3 de janeiro de 2027) na lista, na impressão da semana, na folha do mês e no WhatsApp. Anterior: v2026.10.48 — VMC: a aba abre sempre no mês e na semana de hoje (antes abria na 1ª semana do mês, que podia já ter passado). Anterior: v2026.10.47 — VMC: listas de irmãos, irmãs e ajudantes nas caixas de seleção em ordem alfabética (só na exibição; o rodízio não muda) e botão 🔍 em cada caixa para digitar e achar o nome. Anterior: v2026.10.46 — Enviar Oradores: ✏️ editar designação (manual) e ✏️ editar congregação convidada (muda dia/horário/endereço e move as datas das designações de uma vez), com botão '⚠️ Enviar correção' por WhatsApp. Discurso Público: ✏️ editar orador (nome, congregação, telefone) atualizando todos os sábados, designações de envio e folhas. Anterior: v2026.10.45 — Pedir temas: seletor de abertura da mensagem (6 modelos, sem 'Paz!'). Anterior: v2026.10.44 — Discurso Público: botão '📨 Pedir temas às congregações' (mensagem de WhatsApp para a congregação que envia oradores: seleção de temas do mês ou pedido da lista de temas, com prazo de 45 dias antes do mês, telefone guardado e marca de enviado). Anterior: v2026.10.43 — Nomes dos botões: '📖 Reunião Vida e Ministério' (antes Programa) e '🎤 Discurso Público e Estudo de Sentinela' (antes Reunião Pública). Anterior: v2026.10.42 — Manuais atualizados (Irmão, Responsável) e novo Manual do Secretário (manual-secretario.html), com botão 📘 Manual no painel do Secretário e na aba Manual do Responsável. Anterior: v2026.10.41 — Relatório do Secretário, aba Publicadores: botão ✏️ para corrigir o nome (mantém o histórico de relatórios, grupo e acompanhamento). Anterior: v2026.10.40 — Sugerir temas do mês agora com caixinha de aceite por sábado: marcados ficam, 'Sugerir outros' refaz só os não marcados (sem repetir o recusado), 'Gravar os marcados' grava só os aceitos. Anterior: v2026.10.39 — Lista de temas atualizada (4 temas descontinuados: 59, 82, 122, 123; 10 títulos corrigidos) e botão '📥 Atualizar lista de temas' na aba Discurso Público: o responsável escolhe o PDF (ou texto) da lista oficial, vê o que muda e confirma; a lista fica no Firebase (dp_config/temasLista), sem mexer no index.html. Anterior: v2026.10.38 — Discurso Público: botão '🎯 Sugerir temas do mês' (preenche só o tema, respeitando 4 meses antes e depois da data de cada sábado, temas já definidos ficam fixos, mostra prévia antes de gravar); tela '📊 Controle de temas' (livre / em espera / agendado / nunca usado); seletor de ANO (planejar 2027). Anterior: v2026.10.37 — Convites (aba Pioneiros do Secretário): tela para criar/duplicar/apagar convites (texto próprio de cada evento), escolher destinatários (atalhos: pioneiros regulares, auxiliares, todos, grupos; busca; marcação nome a nome), cadastrar o telefone de cada pessoa (privado/<chave>/telefone) e enviar por WhatsApp direto na conversa da pessoa, com marca de quem já teve o WhatsApp aberto; imprime uma carta por página. Convites ficam em dp_config/convites. Anterior: v2026.10.36 — Aba Pioneiros (secretário/responsável): botão "✉️ Cartas convite" gera uma carta por pioneiro regular ativo (uma por página A4, nome preenchido automaticamente; texto, data e horário ficam no objeto CARTA_CONVITE). Anterior: v2026.10.35 — Minha Escala: nome passa a fixar ao fechar/abrir o app; Relatório de campo só mostra 'enviado' quando o servidor confirma; Secretário: botão 'Ocultar do quadro' + inativos (6+ meses) saem da folha dos grupos e da cópia dos usuários. Anterior: v2026.10.34 — Oradores locais: na aba Discurso Público aparece 'Imprimir designação' e 'WhatsApp' sozinhos quando o orador é local (congregação Parque Tietê/local ou nome na lista de oradores locais); aba Enviar Oradores lista os discursos locais automaticamente; ficha do orador local com endereço do salão e horário do sábado. Anterior: v2026.10.33 — Escala: Áudio e Vídeo sorteados PRIMEIRO e nunca ficam vazios (último recurso); rodízio continua de onde a escala gravada parou (corrige Zoom repetido após restaurar outubro); intervalo mínimo conta em todas as passadas; campo vazio aparece como '— designar —' e o responsável pode preencher; Remover mês limpa dados locais. Anterior: v2026.10.32 — Folha do mês do Discurso Público em A4 RETRATO (mês inteiro em uma folha); tela Folhas A4 com todas as folhas gerais (VMC mês/semana, Discurso Público mês/semana, limpeza, grupos) e botão do responsável para LIBERAR/BLOQUEAR cada folha para os usuários (guardado em dp_config/folhasLiberadas). S-89 e Meu Histórico não mudaram. Anterior: v2026.10.31 — VMC do mês e Discurso Público do mês SEMPRE em uma única folha A4 (a letra se ajusta sozinha ao maior tamanho que cabe). Anterior: v2026.10.30 — Folhas A4 bem mais legíveis para os irmãos idosos (VMC do mês, Discurso Público do mês e da semana, histórico, S-89, grupos). Anterior: v2026.10.29 — Meu Campo (cronômetro, diário de campo, meta e progresso de 600 h do pioneiro regular), aba Pioneiros no Secretário (ritmo e quem está abaixo), lembretes de relatório/ritmo, preencher relatório pelo diário. Anterior: v2026.10.28 — Rodízio da escala evita (se possível) quem tem parte na VMC (quarta) ou é presidente/orador/condutor/leitor da Sentinela no Discurso Público (sábado) no mesmo dia; botão 'Conferir conflitos'. Anterior: v2026.10.27 — Escala BLINDADA: gravação só por data (nunca o mapa inteiro), só o responsável grava, datas já salvas nunca são sobrescritas, carimbo de versão (_v=3) para as regras do Firebase barrarem versões antigas, travar mês, backup diário da escala com restauração, restaurar outubro/2026 pelo PDF, sem regeneração silenciosa quando a escala some, trocas arquivadas não são reaplicadas. Folha dos grupos agora em A4 retrato (2 colunas). Anterior: v2026.10.26 — Junção: VMC com treinamento; escala de limpeza (banner, ajustes, avisos, folha A4); folha A4 dos membros dos grupos; tela Folhas A4. A impressão da escala (v2026.10.25) não foi alterada. Anterior: v2026.10.25 — Imprimir escala: Congresso/Assembleia viram quadro largo (período, descrição, tema, ministério normal + Isaías 6:8). Anterior: v2026.10.24 — Imprimir escala: sem "Volante", separador Função│Nome, "Sem reunião" da mesma semana juntos, botão ocultar quadro, ajuste automático p/ mês de 5 semanas caber em 1 folha. Anterior: v2026.10.23 — Imprimir escala: só a lista (sem banners/status/limpeza), A4, letras grandes. Anterior: v2026.10.22 — Identificação do publicador ignora cópias inativas do nome (corrige 'seu nome não está na lista'). Anterior: v2026.10.21 — Importar grupos usa os nomes da lista de grupos (corrige o cadastro, adiciona quem falta, aponta quem está fora dos grupos). Anterior: v2026.10.20 — Grupos de congregação: login do superintendente/ajudante, avisos por grupo e 'já conversei'. Anterior: v2026.10.19 — Botão 'Não participei neste mês'; avisos Irregular/Inativo só para secretário e responsável. Anterior: v2026.10.18 — Relatório de Campo: formulário do publicador (S-4), cadastro de publicadores, painel do secretário com S-1 e cartões S-21. Anterior: v2026.10.17 — Minha Escala mostra o slip S-89-T (verde) para Leitura e Ministério, inclusive para irmãs e ajudantes; só semanas de meses publicados; data da reunião = quarta; lista de nomes inclui o cadastro do VMC. Anterior: v2026.10.16 — Aplicar/entrar/sair do modo responsável NÃO refazem mais a escala (só redesenham a salva); celulares redesenham quando um evento muda; modo teste com faixa visível; reparo protegido; gravação da escala não apaga substituições. Anterior: v2026.10.15 — Microfone/Indicadores: escolher entre irmãos já cadastrados; restaurar backup NÃO regenera mais a escala; backups podem ser apagados. Anterior: v2026.10.14 — Cadastro blindado: liberados/bloqueados em nó separado, gravação sem apagar campos desconhecidos, backups diários com restauração. Anterior: v2026.10.13 — Plano de Segurança COMPLETO (21 itens) + novo ano de serviço/plano novo pelo responsável. Anterior: v2026.10.12 — Plano de Segurança: prazo bloqueia indicador que não leu + avisos ao responsável. Anterior: v2026.10.11 — Plano de Segurança S-288 com trava de leitura reforçada (rolagem + tempo mínimo + perguntas). Anterior: v2026.10.10 — Palco passa a ser UM irmão por reunião (em vez de dupla). Anterior: v2026.10.09 — Liberar/bloquear por treinamento em TODAS as designações (palco, microfone, áudio, vídeo, zoom, indicador). Anterior: v2026.10.08 — Palco: tirar ou trocar um irmão só (sem apagar as duplas à mão). Anterior: v2026.10.07 — Releitura ao voltar ao app, aviso de nova versão e sw.js com rede primeiro. Anterior: v2026.10.06 — Botões de indicadores (atualizar/regenerar) só mexem de hoje em diante; reuniões passadas ficam intactas. Anterior: v2026.10.05 — Treinamento de segurança vence em 12 meses (Plano S-288, item 19) e bloqueia o indicador após vencer. Anterior: v2026.09.04 — bloqueio de indicadores sem treinamento. v2026.09.03 — Botões de WhatsApp (VMC, Discurso Público, Enviar Oradores) + sistema de temas: bloqueio automático de 4 meses, temas indisponíveis temporariamente, repertório por orador -->
+<!-- Versão: v2026.10.50 — Escala dos meses (microfone, som, indicadores...): mês novo nasce como RASCUNHO e só aparece para os irmãos depois de '📢 Publicar'; reuniões que já passaram somem da tela dos irmãos (a de hoje ainda aparece); o responsável vê tudo. Meses que já estavam no ar continuam publicados. VMC e Discurso Público não mudam. Anterior: v2026.10.49 — VMC: semana que atravessa o mês/ano agora aparece certa (ex.: 28 de dezembro de 2026 - 3 de janeiro de 2027) na lista, na impressão da semana, na folha do mês e no WhatsApp. Anterior: v2026.10.48 — VMC: a aba abre sempre no mês e na semana de hoje (antes abria na 1ª semana do mês, que podia já ter passado). Anterior: v2026.10.47 — VMC: listas de irmãos, irmãs e ajudantes nas caixas de seleção em ordem alfabética (só na exibição; o rodízio não muda) e botão 🔍 em cada caixa para digitar e achar o nome. Anterior: v2026.10.46 — Enviar Oradores: ✏️ editar designação (manual) e ✏️ editar congregação convidada (muda dia/horário/endereço e move as datas das designações de uma vez), com botão '⚠️ Enviar correção' por WhatsApp. Discurso Público: ✏️ editar orador (nome, congregação, telefone) atualizando todos os sábados, designações de envio e folhas. Anterior: v2026.10.45 — Pedir temas: seletor de abertura da mensagem (6 modelos, sem 'Paz!'). Anterior: v2026.10.44 — Discurso Público: botão '📨 Pedir temas às congregações' (mensagem de WhatsApp para a congregação que envia oradores: seleção de temas do mês ou pedido da lista de temas, com prazo de 45 dias antes do mês, telefone guardado e marca de enviado). Anterior: v2026.10.43 — Nomes dos botões: '📖 Reunião Vida e Ministério' (antes Programa) e '🎤 Discurso Público e Estudo de Sentinela' (antes Reunião Pública). Anterior: v2026.10.42 — Manuais atualizados (Irmão, Responsável) e novo Manual do Secretário (manual-secretario.html), com botão 📘 Manual no painel do Secretário e na aba Manual do Responsável. Anterior: v2026.10.41 — Relatório do Secretário, aba Publicadores: botão ✏️ para corrigir o nome (mantém o histórico de relatórios, grupo e acompanhamento). Anterior: v2026.10.40 — Sugerir temas do mês agora com caixinha de aceite por sábado: marcados ficam, 'Sugerir outros' refaz só os não marcados (sem repetir o recusado), 'Gravar os marcados' grava só os aceitos. Anterior: v2026.10.39 — Lista de temas atualizada (4 temas descontinuados: 59, 82, 122, 123; 10 títulos corrigidos) e botão '📥 Atualizar lista de temas' na aba Discurso Público: o responsável escolhe o PDF (ou texto) da lista oficial, vê o que muda e confirma; a lista fica no Firebase (dp_config/temasLista), sem mexer no index.html. Anterior: v2026.10.38 — Discurso Público: botão '🎯 Sugerir temas do mês' (preenche só o tema, respeitando 4 meses antes e depois da data de cada sábado, temas já definidos ficam fixos, mostra prévia antes de gravar); tela '📊 Controle de temas' (livre / em espera / agendado / nunca usado); seletor de ANO (planejar 2027). Anterior: v2026.10.37 — Convites (aba Pioneiros do Secretário): tela para criar/duplicar/apagar convites (texto próprio de cada evento), escolher destinatários (atalhos: pioneiros regulares, auxiliares, todos, grupos; busca; marcação nome a nome), cadastrar o telefone de cada pessoa (privado/<chave>/telefone) e enviar por WhatsApp direto na conversa da pessoa, com marca de quem já teve o WhatsApp aberto; imprime uma carta por página. Convites ficam em dp_config/convites. Anterior: v2026.10.36 — Aba Pioneiros (secretário/responsável): botão "✉️ Cartas convite" gera uma carta por pioneiro regular ativo (uma por página A4, nome preenchido automaticamente; texto, data e horário ficam no objeto CARTA_CONVITE). Anterior: v2026.10.35 — Minha Escala: nome passa a fixar ao fechar/abrir o app; Relatório de campo só mostra 'enviado' quando o servidor confirma; Secretário: botão 'Ocultar do quadro' + inativos (6+ meses) saem da folha dos grupos e da cópia dos usuários. Anterior: v2026.10.34 — Oradores locais: na aba Discurso Público aparece 'Imprimir designação' e 'WhatsApp' sozinhos quando o orador é local (congregação Parque Tietê/local ou nome na lista de oradores locais); aba Enviar Oradores lista os discursos locais automaticamente; ficha do orador local com endereço do salão e horário do sábado. Anterior: v2026.10.33 — Escala: Áudio e Vídeo sorteados PRIMEIRO e nunca ficam vazios (último recurso); rodízio continua de onde a escala gravada parou (corrige Zoom repetido após restaurar outubro); intervalo mínimo conta em todas as passadas; campo vazio aparece como '— designar —' e o responsável pode preencher; Remover mês limpa dados locais. Anterior: v2026.10.32 — Folha do mês do Discurso Público em A4 RETRATO (mês inteiro em uma folha); tela Folhas A4 com todas as folhas gerais (VMC mês/semana, Discurso Público mês/semana, limpeza, grupos) e botão do responsável para LIBERAR/BLOQUEAR cada folha para os usuários (guardado em dp_config/folhasLiberadas). S-89 e Meu Histórico não mudaram. Anterior: v2026.10.31 — VMC do mês e Discurso Público do mês SEMPRE em uma única folha A4 (a letra se ajusta sozinha ao maior tamanho que cabe). Anterior: v2026.10.30 — Folhas A4 bem mais legíveis para os irmãos idosos (VMC do mês, Discurso Público do mês e da semana, histórico, S-89, grupos). Anterior: v2026.10.29 — Meu Campo (cronômetro, diário de campo, meta e progresso de 600 h do pioneiro regular), aba Pioneiros no Secretário (ritmo e quem está abaixo), lembretes de relatório/ritmo, preencher relatório pelo diário. Anterior: v2026.10.28 — Rodízio da escala evita (se possível) quem tem parte na VMC (quarta) ou é presidente/orador/condutor/leitor da Sentinela no Discurso Público (sábado) no mesmo dia; botão 'Conferir conflitos'. Anterior: v2026.10.27 — Escala BLINDADA: gravação só por data (nunca o mapa inteiro), só o responsável grava, datas já salvas nunca são sobrescritas, carimbo de versão (_v=3) para as regras do Firebase barrarem versões antigas, travar mês, backup diário da escala com restauração, restaurar outubro/2026 pelo PDF, sem regeneração silenciosa quando a escala some, trocas arquivadas não são reaplicadas. Folha dos grupos agora em A4 retrato (2 colunas). Anterior: v2026.10.26 — Junção: VMC com treinamento; escala de limpeza (banner, ajustes, avisos, folha A4); folha A4 dos membros dos grupos; tela Folhas A4. A impressão da escala (v2026.10.25) não foi alterada. Anterior: v2026.10.25 — Imprimir escala: Congresso/Assembleia viram quadro largo (período, descrição, tema, ministério normal + Isaías 6:8). Anterior: v2026.10.24 — Imprimir escala: sem "Volante", separador Função│Nome, "Sem reunião" da mesma semana juntos, botão ocultar quadro, ajuste automático p/ mês de 5 semanas caber em 1 folha. Anterior: v2026.10.23 — Imprimir escala: só a lista (sem banners/status/limpeza), A4, letras grandes. Anterior: v2026.10.22 — Identificação do publicador ignora cópias inativas do nome (corrige 'seu nome não está na lista'). Anterior: v2026.10.21 — Importar grupos usa os nomes da lista de grupos (corrige o cadastro, adiciona quem falta, aponta quem está fora dos grupos). Anterior: v2026.10.20 — Grupos de congregação: login do superintendente/ajudante, avisos por grupo e 'já conversei'. Anterior: v2026.10.19 — Botão 'Não participei neste mês'; avisos Irregular/Inativo só para secretário e responsável. Anterior: v2026.10.18 — Relatório de Campo: formulário do publicador (S-4), cadastro de publicadores, painel do secretário com S-1 e cartões S-21. Anterior: v2026.10.17 — Minha Escala mostra o slip S-89-T (verde) para Leitura e Ministério, inclusive para irmãs e ajudantes; só semanas de meses publicados; data da reunião = quarta; lista de nomes inclui o cadastro do VMC. Anterior: v2026.10.16 — Aplicar/entrar/sair do modo responsável NÃO refazem mais a escala (só redesenham a salva); celulares redesenham quando um evento muda; modo teste com faixa visível; reparo protegido; gravação da escala não apaga substituições. Anterior: v2026.10.15 — Microfone/Indicadores: escolher entre irmãos já cadastrados; restaurar backup NÃO regenera mais a escala; backups podem ser apagados. Anterior: v2026.10.14 — Cadastro blindado: liberados/bloqueados em nó separado, gravação sem apagar campos desconhecidos, backups diários com restauração. Anterior: v2026.10.13 — Plano de Segurança COMPLETO (21 itens) + novo ano de serviço/plano novo pelo responsável. Anterior: v2026.10.12 — Plano de Segurança: prazo bloqueia indicador que não leu + avisos ao responsável. Anterior: v2026.10.11 — Plano de Segurança S-288 com trava de leitura reforçada (rolagem + tempo mínimo + perguntas). Anterior: v2026.10.10 — Palco passa a ser UM irmão por reunião (em vez de dupla). Anterior: v2026.10.09 — Liberar/bloquear por treinamento em TODAS as designações (palco, microfone, áudio, vídeo, zoom, indicador). Anterior: v2026.10.08 — Palco: tirar ou trocar um irmão só (sem apagar as duplas à mão). Anterior: v2026.10.07 — Releitura ao voltar ao app, aviso de nova versão e sw.js com rede primeiro. Anterior: v2026.10.06 — Botões de indicadores (atualizar/regenerar) só mexem de hoje em diante; reuniões passadas ficam intactas. Anterior: v2026.10.05 — Treinamento de segurança vence em 12 meses (Plano S-288, item 19) e bloqueia o indicador após vencer. Anterior: v2026.09.04 — bloqueio de indicadores sem treinamento. v2026.09.03 — Botões de WhatsApp (VMC, Discurso Público, Enviar Oradores) + sistema de temas: bloqueio automático de 4 meses, temas indisponíveis temporariamente, repertório por orador -->
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -581,7 +581,7 @@ body.dark-mode .conf-badge.pendente { background: #2a2a15; color: #ca8a04; borde
     <div class="modal-cab">
       <span>
         <span class="modal-cab-titulo">👨‍💼 Área do Responsável</span>
-        <span style="font-size:10px;color:#9ca3af;font-weight:normal;margin-left:8px">v2026.10.49</span>
+        <span style="font-size:10px;color:#9ca3af;font-weight:normal;margin-left:8px">v2026.10.50</span>
       </span>
       <button class="btn-fechar" onclick="fecharPrincipal()">✕</button>
     </div>
@@ -4254,12 +4254,13 @@ function renderMesSalvo(mes, ano, escSalva, substs) {
   var reunioes = gerarReunioes(mes, ano);
   var nomeMes = new Date(ano,mes-1,1).toLocaleString('pt-BR',{month:'long'});
   var chave = chaveMes(mes, ano);
+  if (!modoResponsavel && _rascunhos[chave]) return;   // mês ainda não publicado: os irmãos não veem
   var bloco = document.createElement('div');
   bloco.className = 'mes-bloco';
   bloco.dataset.chavemes = chave;
   bloco.innerHTML = '<div class="mes-cab"><span class="mes-nome">'+nomeMes+' '+ano+'</span>'+
     '<div style="display:flex;align-items:center;gap:12px">'+
-    '<span class="mes-resp">Responsável: Eriton Oliveira</span>'+
+    escalaBotaoCabecalho(chave)+'<span class="mes-resp">Responsável: Eriton Oliveira</span>'+
     '<button class="btn-apagar-mes" onclick="apagarMes(\'' + chave + '\')" title="Remover este mês">&#128465; Remover</button>'+
     '</div></div>';
   var grid = document.createElement('div');
@@ -4269,6 +4270,11 @@ function renderMesSalvo(mes, ano, escSalva, substs) {
     var ev = eventoNaSemana(r.data);
     var dataISO = toISO(r.data);
     var dataLabel = fmtData(r.data);
+    if (!modoResponsavel) {   // reunião que já passou some para os irmãos (a de hoje ainda aparece)
+      var _ref = new Date(r.data);
+      if (r.tipo === 'Quarta' && ev && ev.tipo === 'muda-dia') _ref.setDate(_ref.getDate() - 1);
+      if (toISO(_ref) < toISO(new Date())) return;
+    }
 
     if(ev&&ev.tipo==='celebracao'&&r.tipo!=='Quarta') ev=null;
     var evCancela = ev&&(ev.tipo==='congresso'||ev.tipo==='assembleia'||ev.tipo==='manutencao'||
@@ -4369,6 +4375,7 @@ function renderMesSalvo(mes, ano, escSalva, substs) {
     grid.appendChild(c);
   });
 
+  if (!modoResponsavel && !grid.children.length) return;   // mês inteiro já passou
   bloco.appendChild(grid);
   document.getElementById('lista').appendChild(bloco);
 }
@@ -4596,7 +4603,7 @@ function renderPainelMeses() {
     var ano = partes[0] || '';
     var nomeMes = mesesNomes[parseInt(partes[1])] || chave;
     return '<div style="background:#f0f4ff;border:1px solid #c7d2fe;border-radius:8px;padding:8px 12px;display:flex;align-items:center;gap:10px">' +
-      '<span style="font-size:13px;font-weight:bold;color:#1a4fa3">📅 ' + nomeMes + ' ' + ano + '</span>' +
+      '<span style="font-size:13px;font-weight:bold;color:#1a4fa3">📅 ' + nomeMes + ' ' + ano + '</span>' + escalaBotoesPublicacao(chave) +
       (_travados && _travados[chave]
         ? '<button onclick="escalaTravarMes(\'' + chave + '\',false)" style="background:#dcfce7;color:#166534;border:1px solid #86efac;border-radius:6px;padding:3px 10px;font-size:11px;cursor:pointer;font-weight:bold">🔒 Travado · destravar</button>'
         : '<button onclick="escalaTravarMes(\'' + chave + '\',true)" style="background:#fef9c3;color:#854d0e;border:1px solid #fde047;border-radius:6px;padding:3px 10px;font-size:11px;cursor:pointer;font-weight:bold">🔓 Travar</button>' +
@@ -4618,6 +4625,12 @@ function adicionarMeses(mesInicio, ano, qtd) {
   if (novos.length === 0) {
     // Todos os meses já existem — não precisa fazer nada
     return;
+  }
+  // Mês novo nasce como RASCUNHO: só o responsável vê até clicar em "Publicar"
+  if (modoResponsavel && db && firebaseOk) {
+    var _upR = {};
+    novos.forEach(function(it) { var c = chaveMes(it.m, it.a); _rascunhos[c] = true; _upR['escala/estado/rascunhos/' + c] = true; });
+    db.ref().update(_upR).catch(function(e) { alert('Não consegui marcar o mês como rascunho: ' + e.message); });
   }
   // Se já tem escalaGerada do Firebase, usa renderMesSalvo
   var temDados = Object.keys(escalaGerada).length > 0;
@@ -4650,6 +4663,7 @@ var _estadoCarregado = false; // vira true quando o Firebase respondeu com o est
 var ESCALA_SCHEMA = 3;
 var _escalaRemota = {};   // última cópia de escala/estado/escalaGerada vista no Firebase
 var _travados = {};       // escala/estado/travados: {'2026-10': true}
+var _rascunhos = {};      // escala/estado/rascunhos: {'2027-02': true} = mês ainda NÃO publicado (só o responsável vê)
 var _backupEscalaFeito = false;
 
 function mesTravadoISO(dataISO) { return !!_travados[String(dataISO || '').slice(0, 7)]; }
@@ -5408,6 +5422,7 @@ function ouvirMeses() {
 
     // cópia fiel do que está no Firebase (base para gravar só o que mudou) + meses travados
     _travados = dados.travados || {};
+    _rascunhos = dados.rascunhos || {};
     _escalaRemota = {};
     Object.keys(dados.escalaGerada || {}).forEach(function(d) { _escalaRemota[d] = copiaJSON(dados.escalaGerada[d]); });
     backupEscalaDoDia(dados);
@@ -5512,6 +5527,7 @@ function processarMeses(mesesSalvos, dadosEstado) {
   if (typeof renderPainelMeses === 'function') renderPainelMeses();
   // Guarda com quais eventos esta tela foi desenhada (para redesenhar se a config mudar)
   _hashEventosRender = JSON.stringify(eventos);
+  escalaAvisoVazio();
 }
 
 function mostrarAvisoEscalaAusente() {
@@ -5548,6 +5564,7 @@ function redesenharEscalaLocal(salvarSeNovo) {
   atualizarSubtitulo();
   if (typeof renderPainelMeses === 'function') renderPainelMeses();
   _hashEventosRender = JSON.stringify(eventos);
+  escalaAvisoVazio();
   // Só grava se uma data nova (antes sem escala) acabou de ser preenchida, e só quem é responsável
   if (salvarSeNovo && Object.keys(escalaGerada).length !== antes) salvarMesesFirebase();
 }
@@ -6080,7 +6097,7 @@ setInterval(renderPainelTrocas, 60000);
 
 // ===================== PWA — SERVICE WORKER + ATUALIZAÇÃO =====================
 // Mantenha igual à versão mostrada na Área do Responsável e à VERSAO do sw.js
-window.APP_VERSAO = 'v2026.10.49';
+window.APP_VERSAO = 'v2026.10.50';
 
 function mostrarBannerNovaVersao() {
   if (document.getElementById('banner-nova-versao')) return;
@@ -6493,6 +6510,7 @@ function trocarNomeMinhaEscala() {
   };
   var hoje = new Date(); hoje.setHours(0,0,0,0);
   Object.keys(escalaGerada).sort().forEach(function(dataISO) {
+    if (!modoResponsavel && _rascunhos[dataISO.slice(0, 7)]) return;   // mês não publicado
     var des = escalaGerada[dataISO];
     // Verifica substituições
     Object.keys(setorLabelsLocal).forEach(function(campo) {
@@ -13092,6 +13110,42 @@ function vmcBuscaMelhorar() {
   function iniciar() { try { new MutationObserver(agendar).observe(document.body, { childList: true, subtree: true }); agendar(); } catch(e) {} }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
+
+// ══ PUBLICAR MÊS DA ESCALA + ESCONDER O QUE PASSOU (v2026.10.50) ═══
+function escalaBotaoCabecalho(chave) {
+  if (!modoResponsavel || !_rascunhos[chave]) return '';
+  return '<span style="background:#fef3c7;color:#92400e;border-radius:10px;padding:2px 8px;font-size:11px;font-weight:bold">📝 RASCUNHO — só você vê</span>' +
+    '<button onclick="escalaPublicarMes(\'' + chave + '\',true)" style="background:#15803d;color:white;border:none;border-radius:6px;padding:4px 10px;font-size:11px;font-weight:bold;cursor:pointer">📢 Publicar</button>';
+}
+function escalaBotoesPublicacao(chave) {
+  if (_rascunhos[chave]) {
+    return '<span style="background:#fef3c7;color:#92400e;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:bold">📝 rascunho</span>' +
+      '<button onclick="escalaPublicarMes(\'' + chave + '\',true)" style="background:#15803d;color:white;border:none;border-radius:6px;padding:3px 10px;font-size:11px;font-weight:bold;cursor:pointer">📢 Publicar</button>';
+  }
+  return '<span style="background:#dcfce7;color:#166534;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:bold">✅ publicado</span>' +
+    '<button onclick="escalaPublicarMes(\'' + chave + '\',false)" style="background:white;color:#475569;border:1px solid #cbd5e1;border-radius:6px;padding:3px 8px;font-size:11px;cursor:pointer">↩ Tirar do ar</button>';
+}
+function escalaPublicarMes(chave, publicar) {
+  if (!modoResponsavel) { pedirSenhaCallback = function() { escalaPublicarMes(chave, publicar); }; pedirSenha(); return; }
+  if (!firebaseOk || !db) { alert('Sem conexão com o banco de dados.'); return; }
+  if (publicar && !confirm('Publicar ' + chave + '? A partir de agora os irmãos passam a ver a escala deste mês.')) return;
+  if (!publicar && !confirm('Tirar ' + chave + ' do ar? Os irmãos deixam de ver este mês (as reuniões que já passaram também não aparecem para eles).')) return;
+  var up = {}; up['escala/estado/rascunhos/' + chave] = publicar ? null : true;
+  db.ref().update(up).then(function() {
+    if (publicar) delete _rascunhos[chave]; else _rascunhos[chave] = true;
+    try { redesenharEscalaLocal(false); renderPainelMeses(); } catch(e) {}
+  }).catch(function(e) { alert('Não consegui ' + (publicar ? 'publicar' : 'tirar do ar') + ': ' + e.message); });
+}
+function escalaAvisoVazio() {
+  var lista = document.getElementById('lista'); if (!lista) return;
+  var velho = document.getElementById('aviso-escala-vazia'); if (velho) velho.remove();
+  if (modoResponsavel || !Object.keys(mesesGerados).length) return;
+  if (lista.querySelector('.mes-bloco')) return;
+  var d = document.createElement('div'); d.id = 'aviso-escala-vazia';
+  d.style.cssText = 'text-align:center;padding:28px 16px;color:#64748b;font-size:14px;background:white;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.06)';
+  d.innerHTML = '📅 <b>A escala dos próximos dias será publicada em breve.</b><br><span style="font-size:12px">Assim que o responsável publicar, ela aparece aqui.</span>';
+  lista.appendChild(d);
+}
 
 // ── Rodízio automático (Presidente, Leitor, Oração final) ───────
 function dpRodizioAuto() {
